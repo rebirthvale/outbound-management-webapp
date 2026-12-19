@@ -1,0 +1,26 @@
+{
+  "name": "wms-outbound-management",
+  "version": "1.0.0",
+  "description": "Outbound Management module of a Warehouse Management System (Node.js SOA, MySQL database-per-service)",
+  "private": true,
+  "main": "backend/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "db:reset": "node scripts/db-reset.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "mysql-memory-server": "^1.18.0"
+  }
+}
